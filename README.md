@@ -29,7 +29,8 @@ Turn logos, artwork, pixel art and photos into SVG, PDF or EPS. On Windows or Ma
 ## TL;DR
 
 - 🎯 **Auto settings.** It works out whether you gave it a logo, pixel art or a photo, and traces it the right way.
-- ⭕ **Clean geometry.** Circles come out as circles, lines as lines, and shapes the pixels clearly show (rectangles, ellipses, rounded corners) as those shapes.
+- ⭕ **Clean geometry.** Circles come out as circles, lines as lines, and shapes the pixels clearly show (rectangles, ellipses, rounded corners) as those shapes, with seam-free edges and straight baselines.
+- 🌈 **Smooth gradients and de-dithering.** Linear and radial gradients (even partially occluded) stay smooth and compact, ordered dithers clean up automatically, and small text keeps crisp `i`/`j` dots.
 - ✏️ **Finish by hand.** Show the nodes, round a corner, drag or delete a node, delete or merge shapes. Ctrl+Z undoes anything.
 - 🌐 **The whole app in your browser, too.** The desktop app itself, compiled to WebAssembly: your picture never leaves your computer.
 - 📂 **Batches and vector files.** Drop several pictures at once, or open a PDF, Illustrator, SVG or Photoshop file and keep how it looks.

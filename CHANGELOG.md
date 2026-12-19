@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0 (December 19, 2026)
+
+- Smoother linear and radial gradients, including sun and glow gradients partially behind foreground shapes, with fewer redundant gradient stops.
+- Automatic de-dithering for ordered-dithered gradients and artwork, producing clean, compact vectors instead of noisy pixel dots.
+- Seam-free adjacent shapes: anti-aliased edge slivers and lens artifacts between neighboring shapes are eliminated with zero gaps.
+- Straighter collinear baselines and grid lines where shapes meet across charts, frames, and diagrams.
+- Sharper small lettering with floating `i` and `j` dots preserved cleanly.
+- More accurate automatic category detection (`Auto` mode) and identical output across runs and platforms.
+
 ## 1.2.0 (December 18, 2026)
 
 - Faster tracing and lower memory usage across smoothing, fitting, and corner refinement.
