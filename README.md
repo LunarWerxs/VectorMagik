@@ -20,7 +20,7 @@ Turn logos, artwork, pixel art and photos into SVG, PDF or EPS. On Windows or Ma
 
 <br/>
 
-<img src="docs/demo.gif" alt="VectorMagik in the browser: a logo is opened and traced, a corner rounded from its node menu, the picture and the vector compared, and the Save popup opened" width="840" />
+<img src="docs/demo.gif" alt="VectorMagik in the browser: opening a picture, tracing it into a clean vector, toggling pixels and curve nodes, viewing side by side, and opening Save" width="840" />
 
 </div>
 
