@@ -6,18 +6,17 @@
 
 ### Pictures in, clean vectors out.
 
-Turn logos, artwork, pixel art and photos into SVG, PDF or EPS. On Windows, Mac or Linux, or the very same app right in your browser. **Free for personal use.** Work use is US$9 a month per person.
+Turn logos, artwork, pixel art and photos into SVG, PDF or EPS. On Windows or Mac, or the very same app right in your browser. **Free for personal use.** Work use is US$9 a month per person.
 
 [![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows11&logoColor=white)](#download)
 [![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white)](#download)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=222)](#download)
 [![In your browser](https://img.shields.io/badge/runs%20in%20your%20browser-WebAssembly-654FF0?logo=webassembly&logoColor=white)](https://vectormagik.lunarwerx.com/app/)
 [![Built with Rust](https://img.shields.io/badge/Rust-DEA584?logo=rust&logoColor=222)](https://vectormagik.lunarwerx.com/)
 [![Latest release](https://img.shields.io/github/v/release/LunarWerxs/VectorMagik?sort=semver)](https://github.com/LunarWerxs/VectorMagik/releases)
-[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-orange)](#licence)
+[![License](https://img.shields.io/badge/license-Proprietary%20(Free%20Personal)-orange)](#licence)
 [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
-**⬇ Download for** [**Windows**](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-windows-x64-setup.exe) · [**macOS**](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-macos-universal.zip) · [**Linux**](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-linux-x64.deb) · [**▶ Try it in your browser**](https://vectormagik.lunarwerx.com/app/) · [Website](https://vectormagik.lunarwerx.com/)
+**⬇ Download for** [**Windows**](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-windows-x64-setup.exe) · [**macOS**](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-macos-universal.zip) · [**▶ Try it in your browser**](https://vectormagik.lunarwerx.com/app/) · [Website](https://vectormagik.lunarwerx.com/)
 
 <br/>
 
@@ -35,9 +34,9 @@ Turn logos, artwork, pixel art and photos into SVG, PDF or EPS. On Windows, Mac 
 - 🌐 **The whole app in your browser, too.** The desktop app itself, compiled to WebAssembly: your picture never leaves your computer.
 - 📂 **Batches and vector files.** Drop several pictures at once, or open a PDF, Illustrator, SVG or Photoshop file and keep how it looks.
 - 🔒 **Private.** No account, and your pictures never leave your computer; it works offline. It counts its use anonymously: [what it sends](https://vectormagik.lunarwerx.com/privacy/).
-- 💻 **Windows, Mac and Linux.** A Windows installer that keeps itself up to date, a Debian/Ubuntu package, or one portable folder that keeps its settings beside the app. The Windows programs are signed by LUNARWERX LLC.
+- 💻 **Windows and Mac.** A Windows installer that keeps itself up to date, or one portable folder that keeps its settings beside the app. The Windows programs are signed by LUNARWERX LLC.
 - 🎨 **Glass, light or dark.** Frosted panes after Apple's current design.
-- 🧾 **Free** for personal use under PolyForm Noncommercial; [commercial licenses](https://vectormagik.lunarwerx.com/#license) are US$9 a month per seat.
+- 🧾 **Free** for personal, non-commercial use under the VectorMagik Software License (Proprietary); [commercial licenses](https://vectormagik.lunarwerx.com/#license) are US$9 a month per seat.
 
 <div align="center">
 
@@ -51,9 +50,7 @@ Turn logos, artwork, pixel art and photos into SVG, PDF or EPS. On Windows, Mac 
 
 **[VectorMagik for macOS](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-macos-universal.zip)** (Apple Silicon and Intel, macOS 11 or newer): unzip it and move `VectorMagik.app` to Applications. It is not notarized by Apple yet, so the first time, right-click it and choose *Open*, or allow it under *System Settings*, *Privacy & Security*. The command line, `vectormagik-cli`, sits beside it.
 
-**[VectorMagik for Linux (x64)](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-linux-x64.deb)**: on Debian, Ubuntu and their kin, `sudo apt install ./VectorMagik-linux-x64.deb`, then open VectorMagik from the menu (or run `vectormagik`). Or take the **[portable archive](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-linux-x64.tar.gz)**: unpack it anywhere and run `./VectorMagik`. It runs on X11 or Wayland, on any distribution as new as Ubuntu 22.04 or Debian 12, and uses zenity or kdialog for the Open and Save dialogs.
-
-**The engine alone**, for an AI assistant or a script, without the window: [Windows](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-engine-windows-x64.zip) · [macOS](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-engine-macos-universal.zip) · [Linux](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-engine-linux-x64.tar.gz) ([how](#for-ai-assistants-mcp)).
+**The engine alone**, for an AI assistant or a script, without the window: [Windows](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-engine-windows-x64.zip) · [macOS](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-engine-macos-universal.zip) ([how](#for-ai-assistants-mcp)).
 
 No download? **[Open VectorMagik in your browser](https://vectormagik.lunarwerx.com/app/)**: the same app, on your own computer. The desktop app adds working with no internet at all, the command line and pictures up to 100 megapixels (50 in a tab); on Windows, dragging the file straight out of the window.
 
@@ -113,6 +110,6 @@ It runs only on your computer, reads and writes the files it is given, and never
 
 ## Licence
 
-Free for personal and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use needs a license, US$9 a month per seat: [buy one on the site](https://vectormagik.lunarwerx.com/#license) and paste its key into the app's License card.
+Free for personal, non-commercial individual use under the [VectorMagik Software License](LICENSE) (Proprietary — All Rights Reserved). Commercial, business, freelance, or organizational use needs a license, US$9 a month per seat: [buy one on the site](https://vectormagik.lunarwerx.com/#license) and paste its key into the app's License card.
 
 Required Notice: Copyright (c) 2026 LunarWerx.

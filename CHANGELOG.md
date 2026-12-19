@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 (December 18, 2026)
+
+- Faster tracing and lower memory usage across smoothing, fitting, and corner refinement.
+- Sign in with Connections inside the License card so your license follows you across devices.
+- Updated license to the VectorMagik Software License (free for personal, non-commercial individual use; commercial use requires a license).
+- Added native remote configuration support for optional updates and future features.
+
 ## 1.1.1 (November 11, 2026)
 
 - Opening an SVG is safe: a picture inside an SVG that points at a file on your computer

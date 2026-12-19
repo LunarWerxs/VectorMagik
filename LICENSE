@@ -1,131 +1,77 @@
-# PolyForm Noncommercial License 1.0.0
+# VectorMagik Software License Agreement (Proprietary — All Rights Reserved)
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+**Required Notice:** Copyright © 2026 LunarWerx LLC. All Rights Reserved.
 
-## Acceptance
+## Plain-English Summary
 
-In order to get any license under these terms, you must agree
-to them as both strict obligations and conditions to all
-your licenses.
+- **Free for personal use:** You may download and use VectorMagik for free for personal, non-commercial individual projects.
+- **Commercial use requires a paid license:** Any business, freelance, agency, client, or organizational use requires a paid license from LunarWerx LLC.
+- **No redistribution or reverse engineering:** You may not redistribute, resell, bundle, host as a service, modify, or reverse engineer the software without written permission.
+- **Updates & version support:** Older versions may be retired or require updating to continue using certain features or online services.
 
-## Copyright License
+*This summary is for convenience only; the binding terms are below.*
 
-The licensor grants you a copyright license for the
-software to do everything you might do with the software
-that would otherwise infringe the licensor's copyright
-in it for any permitted purpose.  However, you may
-only distribute the software according to [Distribution
-License](#distribution-license) and make changes or new works
-based on the software according to [Changes and New Works
-License](#changes-and-new-works-license).
+---
 
-## Distribution License
+## 1. Definitions
 
-The licensor grants you an additional copyright license
-to distribute copies of the software.  Your license
-to distribute covers distributing the software with
-changes and new works permitted by [Changes and New Works
-License](#changes-and-new-works-license).
+- **"Licensor"** means **LunarWerx LLC**, a Missouri limited liability company.
+- **"Software"** means VectorMagik, including its desktop application, command-line tool, MCP server, browser/WebAssembly build, installer, documentation, and any updates provided by Licensor.
+- **"You"** means the individual or legal entity downloading, installing, accessing, or using the Software.
+- **"Personal Non-Commercial Use"** means private, individual use not connected to any business, employment, contracting, client work, commercial product, monetization, or organizational activity.
+- **"Commercial Use"** means any use by or on behalf of a business, sole proprietorship, freelancer, contractor, agency, educational institution, nonprofit, government entity, or any activity intended for or directed toward commercial advantage, revenue, or monetary compensation.
 
-## Notices
+## 2. Grant of License
 
-You must ensure that anyone who gets a copy of any part of
-the software from you also gets a copy of these terms or the
-URL for them above, as well as copies of any plain-text lines
-beginning with `Required Notice:` that the licensor provided
-with the software.  For example:
+Subject to your compliance with this Agreement, Licensor grants you a limited, revocable, non-exclusive, non-transferable, non-sublicensable license to use the Software as follows:
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+- **Personal Edition:** You may install and use the Software free of charge solely for Personal Non-Commercial Use.
+- **Commercial / Pro License:** If you hold a valid, active paid license key or linked Connections account entitlement from Licensor, you may use the Software for Commercial Use and/or access paid Pro features within the purchased seat limit and license term.
 
-## Changes and New Works License
+No other rights or licenses are granted, expressly or by implication.
 
-The licensor grants you an additional copyright license to
-make changes and new works based on the software for any
-permitted purpose.
+## 3. Restrictions
 
-## Patent License
+Except as expressly permitted by a separate written agreement with Licensor or mandatory applicable law, you may **not**:
 
-The licensor grants you a patent license for the software that
-covers patent claims the licensor can license, or becomes able
-to license, that you would infringe by using the software.
+1. Copy, redistribute, republish, mirror, bundle, rent, lease, lend, sell, resell, or sublicense the Software (in whole or in part).
+2. Host or operate the Software as a service, SaaS, API, or managed platform for third parties.
+3. Modify, adapt, translate, or create derivative works based on the Software.
+4. Reverse engineer, decompile, disassemble, or attempt to derive source code from the Software.
+5. Bypass, disable, tamper with, or circumvent any licensing, activation, trial-period, entitlement, version-retirement, or security mechanism in the Software.
+6. Remove, obscure, or alter any copyright, trademark, attribution, or license notice.
 
-## Noncommercial Purposes
+## 4. Updates, Feature Changes, and Version Retirement
 
-Any noncommercial purpose is a permitted purpose.
+Licensor may update, modify, add, change, or discontinue features of the Software at any time. Licensor may also retire older versions of the Software and require you to update to a newer supported version to continue using certain features or connected services. Licensor has no obligation to provide updates or support for retired versions.
 
-## Personal Uses
+## 5. Ownership
 
-Personal use for research, experiment, and testing for
-the benefit of public knowledge, personal study, private
-entertainment, hobby projects, amateur pursuits, or religious
-observance, without any anticipated commercial application,
-is use for a permitted purpose.
+The Software is licensed, not sold. Licensor retains all right, title, and interest in and to the Software, including all copyrights, trademarks, trade secrets, patents, and other intellectual property rights. **All Rights Reserved.**
 
-## Noncommercial Organizations
+## 6. Third-Party Components
 
-Use by any charitable organization, educational institution,
-public research organization, public safety or health
-organization, environmental protection organization,
-or government institution is use for a permitted purpose
-regardless of the source of funding or obligations resulting
-from the funding.
+The Software may include or interoperate with third-party open-source components governed by their respective licenses, documented in `THIRD-PARTY-NOTICES.txt`. Nothing in this Agreement restricts your rights under those third-party licenses solely with respect to those components.
 
-## Fair Use
+## 7. Termination
 
-You may have "fair use" rights for the software under the
-law. These terms do not limit them.
+This Agreement is effective until terminated. Your license terminates immediately and automatically if you fail to comply with any term of this Agreement, or for paid licenses, when your subscription or license term ends. Upon termination, you must cease all use of the Software and destroy all copies in your possession.
 
-## No Other Rights
+## 8. Disclaimer of Warranty
 
-These terms do not allow you to sublicense or transfer any of
-your licenses to anyone else, or prevent the licensor from
-granting licenses to anyone else.  These terms do not imply
-any other licenses.
+**THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.**
 
-## Patent Defense
+## 9. Limitation of Liability
 
-If you make any written claim that the software infringes or
-contributes to infringement of any patent, your patent license
-for the software granted under these terms ends immediately. If
-your company makes such a claim, your patent license ends
-immediately for work on behalf of your company.
+**TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, OR BUSINESS, ARISING OUT OF OR RELATED TO THIS AGREEMENT OR YOUR USE OF THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. LICENSOR'S TOTAL AGGREGATE LIABILITY SHALL NOT EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID TO LICENSOR FOR THE SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, OR (B) US$10.00.**
 
-## Violations
+## 10. Governing Law
 
-The first time you are notified in writing that you have
-violated any of these terms, or done anything with the software
-not covered by your licenses, your licenses can nonetheless
-continue if you come into full compliance with these terms,
-and take practical steps to correct past violations, within
-32 days of receiving notice.  Otherwise, all your licenses
-end immediately.
+This Agreement is governed by the laws of the State of Missouri, United States of America, without regard to conflict-of-law principles. Any dispute arising out of or relating to this Agreement shall be brought exclusively in the state or federal courts located in Missouri.
 
-## No Liability
+## 11. Contact & Commercial Licensing
 
-***As far as the law allows, the software comes as is, without
-any warranty or condition, and the licensor will not be liable
-to you for any damages arising out of these terms or the use
-or nature of the software, under any kind of legal claim.***
-
-## Definitions
-
-The **licensor** is the individual or entity offering these
-terms, and the **software** is the software the licensor makes
-available under these terms.
-
-**You** refers to the individual or entity agreeing to these
-terms.
-
-**Your company** is any legal entity, sole proprietorship,
-or other kind of organization that you work for, plus all
-organizations that have control over, are under the control of,
-or are under common control with that organization.  **Control**
-means ownership of substantially all the assets of an entity,
-or the power to direct its management and policies by vote,
-contract, or otherwise.  Control can be direct or indirect.
-
-**Your licenses** are all the licenses granted to you for the
-software under these terms.
-
-**Use** means anything you do with the software requiring one
-of your licenses.
+For commercial licensing, volume seats, or questions regarding this Agreement:
+- Website: https://vectormagik.lunarwerx.com/#license
+- Terms: https://vectormagik.lunarwerx.com/terms/
+- Privacy: https://vectormagik.lunarwerx.com/privacy/
