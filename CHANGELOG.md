@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1 (December 20, 2026)
+
+- Native WebP image support (including lossless and alpha transparency) across the desktop app, CLI, MCP server, and browser app.
+- Built-in performance diagnostics (`--lighthouse` and `--perfetto`) backed by local SQLite span recording.
+
 ## 1.3.0 (December 19, 2026)
 
 - Smoother linear and radial gradients, including sun and glow gradients partially behind foreground shapes, with fewer redundant gradient stops.

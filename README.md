@@ -33,7 +33,7 @@ Turn logos, artwork, pixel art and photos into SVG, PDF or EPS. On Windows or Ma
 - 🌈 **Smooth gradients and de-dithering.** Linear and radial gradients (even partially occluded) stay smooth and compact, ordered dithers clean up automatically, and small text keeps crisp `i`/`j` dots.
 - ✏️ **Finish by hand.** Show the nodes, round a corner, drag or delete a node, delete or merge shapes. Ctrl+Z undoes anything.
 - 🌐 **The whole app in your browser, too.** The desktop app itself, compiled to WebAssembly: your picture never leaves your computer.
-- 📂 **Batches and vector files.** Drop several pictures at once, or open a PDF, Illustrator, SVG or Photoshop file and keep how it looks.
+- 📂 **Batches and vector files.** Drop several pictures (including WebP) at once, or open a PDF, Illustrator, SVG or Photoshop file and keep how it looks.
 - 🔒 **Private.** No account, and your pictures never leave your computer; it works offline. It counts its use anonymously: [what it sends](https://vectormagik.lunarwerx.com/privacy/).
 - 💻 **Windows and Mac.** A Windows installer that keeps itself up to date, or one portable folder that keeps its settings beside the app. The Windows programs are signed by LUNARWERX LLC.
 - 🎨 **Glass, light or dark.** Frosted panes after Apple's current design.
