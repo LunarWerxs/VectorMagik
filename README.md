@@ -1,49 +1,26 @@
-<div align="center">
-
-<img src="docs/logo.svg" alt="VectorMagik" width="112" />
+<a href="https://vectormagik.lunarwerx.com/"><img src="docs/readme.webp" alt="VectorMagik: pictures in, clean vectors out" width="100%"></a>
 
 # VectorMagik
 
-### Pictures in, clean vectors out.
+An image vectorizer that turns PNG and JPEG logos, artwork, pixel art and photos into clean SVG, PDF or EPS. On Windows, on a Mac, or right in your browser.
 
-Turn logos, artwork, pixel art and photos into SVG, PDF or EPS. On Windows or Mac, or the very same app right in your browser. **Free for personal use.** Work use is US$9 a month per person.
+**[Windows](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-windows-x64-setup.exe)** · **[macOS](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-macos-universal.zip)** · **[Use it in your browser](https://vectormagik.lunarwerx.com/app/)** · [Website](https://vectormagik.lunarwerx.com/)
 
-[![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows11&logoColor=white)](#download)
-[![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white)](#download)
-[![In your browser](https://img.shields.io/badge/runs%20in%20your%20browser-WebAssembly-654FF0?logo=webassembly&logoColor=white)](https://vectormagik.lunarwerx.com/app/)
-[![Built with Rust](https://img.shields.io/badge/Rust-DEA584?logo=rust&logoColor=222)](https://vectormagik.lunarwerx.com/)
-[![Latest release](https://img.shields.io/github/v/release/LunarWerxs/VectorMagik?sort=semver)](https://github.com/LunarWerxs/VectorMagik/releases)
-[![License](https://img.shields.io/badge/license-Proprietary%20(Free%20Personal)-orange)](#licence)
-[![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
-
-**⬇ Download for** [**Windows**](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-windows-x64-setup.exe) · [**macOS**](https://github.com/LunarWerxs/VectorMagik/releases/latest/download/VectorMagik-macos-universal.zip) · [**▶ Try it in your browser**](https://vectormagik.lunarwerx.com/app/) · [Website](https://vectormagik.lunarwerx.com/)
-
-<br/>
-
-<img src="docs/demo.gif" alt="VectorMagik in the browser: vectorizing a gradient icon, a colorful illustration with editable nodes, and a photograph side by side, then opening Save" width="840" />
-
-</div>
-
----
+[![Release](https://img.shields.io/github/v/release/LunarWerxs/VectorMagik?sort=semver&color=2e7df6)](https://github.com/LunarWerxs/VectorMagik/releases) [![Stars](https://img.shields.io/github/stars/LunarWerxs/VectorMagik?color=f6b02e)](https://github.com/LunarWerxs/VectorMagik/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
 ## TL;DR
 
-- 🎯 **Auto settings.** It works out whether you gave it a logo, pixel art or a photo, and traces it the right way.
-- ⭕ **Clean geometry.** Circles come out as circles, lines as lines, and shapes the pixels clearly show (rectangles, ellipses, rounded corners) as those shapes, with seam-free edges and straight baselines.
-- 🌈 **Smooth gradients and de-dithering.** Linear and radial gradients (even partially occluded) stay smooth and compact, ordered dithers clean up automatically, and small text keeps crisp `i`/`j` dots.
-- ✏️ **Finish by hand.** Show the nodes, round a corner, drag or delete a node, delete or merge shapes. Ctrl+Z undoes anything.
-- 🌐 **The whole app in your browser, too.** The desktop app itself, compiled to WebAssembly: your picture never leaves your computer.
-- 📂 **Batches and vector files.** Drop several pictures (including WebP) at once, or open a PDF, Illustrator, SVG or Photoshop file and keep how it looks.
-- 🔒 **Private.** No account, and your pictures never leave your computer; it works offline. It counts its use anonymously: [what it sends](https://vectormagik.lunarwerx.com/privacy/).
-- 💻 **Windows and Mac.** A Windows installer that keeps itself up to date, or one portable folder that keeps its settings beside the app. The Windows programs are signed by LUNARWERX LLC.
-- 🎨 **Glass, light or dark.** Frosted panes after Apple's current design.
-- 🧾 **Free** for personal, non-commercial use under the VectorMagik Software License (Proprietary); [commercial licenses](https://vectormagik.lunarwerx.com/#license) are US$9 a month per seat.
+- **It picks the settings.** A logo, pixel art and a photo are each traced their own way.
+- **Clean shapes.** Circles come out as circles and straight lines come out straight.
+- **Fix it by hand.** Drag a node, round a corner, delete or merge shapes. Ctrl+Z undoes anything.
+- **Opens design files too:** Photoshop, Illustrator, PDF, EPS and SVG, looking the way they should.
+- **Whole batches.** Drop in several pictures at once.
+- **Private.** Your pictures never leave your computer. It counts its use anonymously: [what it sends](https://vectormagik.lunarwerx.com/privacy/).
+- **Free for personal use.** Work use is US$9 a month per person.
 
-<div align="center">
+<img src="docs/demo.gif" alt="VectorMagik tracing an icon, an illustration and a photo, then saving" width="100%">
 
-<img src="docs/zoom-compare.png" alt="A crop of a logo at six times its size: the picture shows its pixel staircase, the vector shows clean curves and straight edges" width="760" />
-
-</div>
+<img src="docs/zoom-compare.png" alt="A logo at six times its size: the picture is jagged, the vector is smooth" width="100%">
 
 ## Download
 
@@ -79,6 +56,9 @@ No download? **[Open VectorMagik in your browser](https://vectormagik.lunarwerx.
 
 ## Command line
 
+<details>
+<summary>Convert from a script</summary>
+
 `vectormagik-cli.exe` in the same folder does the same work without a window:
 
 ```text
@@ -87,7 +67,12 @@ vectormagik-cli picture.png -o picture.svg --category auto --quality auto --simp
 
 The app's own chain is `--category auto --quality auto --sharpen on --simplify auto --corners on --regularize 0.8 --straighten auto --primitives on --gradients on --stack on`. Run it with `--help` for every option.
 
+</details>
+
 ## For AI assistants (MCP)
+
+<details>
+<summary>Connect it to Claude and others</summary>
 
 The same program is an [MCP](https://modelcontextprotocol.io) server: started with `--mcp`, it lets an AI assistant trace pictures on your computer. Download [the engine alone](#download) (or use the one beside the app) and add it to your assistant. In Claude Code:
 
@@ -108,6 +93,17 @@ The assistant gets three tools:
 - **view**: any picture or vector file as an image the assistant can look at.
 
 It runs only on your computer, reads and writes the files it is given, and never goes online.
+
+</details>
+
+## What VectorMagik is
+
+<details>
+<summary>The longer description</summary>
+
+VectorMagik is a raster to vector converter: PNG to SVG, JPEG to SVG, WebP to SVG, and pictures to PDF or EPS. It runs as a desktop app, as a WebAssembly app in the browser, from the command line and through an MCP server. It is made by [LunarWerx Studios](https://lunarwerx.com), an independent software studio.
+
+</details>
 
 ## Licence
 
