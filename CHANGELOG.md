@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.2 (December 22, 2026)
+
+- The Mac app is signed by LUNARWERX LLC and notarized by Apple, so it opens without a detour through System Settings.
+- Use VectorMagik from ChatGPT: signed-in members get a button for it in the app.
+- The anonymous usage counts now include which buttons, settings and file types are used, sent once a day with no install ID. Never a picture, a file name or a setting's value. The switch under Appearance turns them off.
+- With that switch off, the start-up check no longer says which system or plan the copy is on.
+
 ## 1.3.1 (December 20, 2026)
 
 - Native WebP image support (including lossless and alpha transparency) across the desktop app, CLI, MCP server, and browser app.
