@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.2 (December 25, 2026)
+
+- "Shaded drawing" keeps thin parts at their full width: the trunk of a small tree is no longer pinched between its branches, and there are no more small nicks where a branch meets it.
+
 ## 1.5.1 (December 25, 2026)
 
 - "Shaded drawing" follows small shapes more closely: a drop-shaped mark no longer disappears, short bars keep their square ends, a line that thins to a point stays pointed, and a dark shape keeps its own colour beside a darker one.
