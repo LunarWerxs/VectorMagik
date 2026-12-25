@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.0 (December 25, 2026)
+
+- A new way of tracing drawings with soft shading. Skies, mountains and faces come out as single shapes with smooth gradients, two neighbours share one clean edge with no ghost outline beside it, pen lines have clean ends, and thin tips stay pointed. Auto picks it for large shaded drawings, and "Shaded drawing" is a type you can pick yourself. In an EPS file each shape gets one gradient; in DXF and EMF, one colour.
+- Command line and AI tools: `--centerlines on` gives a drawing's strokes instead of its shapes, as circles, arcs and lines with their sizes, saved as SVG, DXF or JSON. Off unless you ask for it.
+
 ## 1.4.2 (December 24, 2026)
 
 - An SVG, PDF, Illustrator, EPS or Photoshop file you opened can no longer be saved over by its own conversion, as a picture could not.
