@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.1 (December 25, 2026)
+
+- "Shaded drawing" follows small shapes more closely: a drop-shaped mark no longer disappears, short bars keep their square ends, a line that thins to a point stays pointed, and a dark shape keeps its own colour beside a darker one.
+- "Shaded drawing" keeps soft shadows, such as the one behind a cut-paper shape, and fades them smoothly instead of in rings.
+
 ## 1.5.0 (December 25, 2026)
 
 - A new way of tracing drawings with soft shading. Skies, mountains and faces come out as single shapes with smooth gradients, two neighbours share one clean edge with no ghost outline beside it, pen lines have clean ends, and thin tips stay pointed. Auto picks it for large shaded drawings, and "Shaded drawing" is a type you can pick yourself. In an EPS file each shape gets one gradient; in DXF and EMF, one colour.
