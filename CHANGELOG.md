@@ -1,5 +1,38 @@
 # Changelog
 
+## 1.4.2 (December 24, 2026)
+
+- An SVG, PDF, Illustrator, EPS or Photoshop file you opened can no longer be saved over by its own conversion, as a picture could not.
+- A name with a dot in it keeps it when saved, and a file the Save dialog did not ask about is asked about before it is replaced.
+- A converted vector file closes with the close button and Ctrl+W.
+- "Update now" on an old version's notice goes on updating when the version check had no answer.
+- Opening a large picture takes less memory.
+- Tracing is another 15 to 20% quicker on a detailed picture, and draws the same.
+- Windows: no console window flashes up at the start.
+
+## 1.4.1 (December 24, 2026)
+
+- The website rests when you do. The open page redrew itself without a pause, even with nothing on it, which kept the graphics card busy and slowed scrolling and conversions.
+- "Converting…" and how long it may take show in the browser while it works. They were drawn too late to be seen.
+- The website's estimate goes by a browser's speed. It went by the desktop app's, which is quicker, and said 8 seconds for a picture that took 14.
+- The cost of a big picture, how long and about how many nodes, shows in the footer before you convert, also in the one-picture view the website opens in.
+
+## 1.4.0 (December 24, 2026)
+
+- Tracing is two to five times quicker on a detailed picture, and as close to it as before: a new way of smoothing the outlines.
+- A big, busy photo starts lighter. A game scene that came out with 267,000 nodes now takes about 50,000 and looks the same at its own size. Detail, under the type, has Less, Balanced and Full, each with its nodes and time beside it. A small photo keeps every shade, as before.
+- You know before you start: a long conversion says about how long it takes and how many nodes to expect.
+- A changed setting that would take long asks first, and keeps the drawing you have if you say no.
+- A type or setting put back shows the drawing it had at once.
+- Node markers shrink to dots where they crowd, so the picture stays in sight.
+
+## 1.3.3 (December 23, 2026)
+
+- Auto recognizes an illustration with gradients saved as a JPEG. It took one for a photo and traced every speck of JPEG noise: 57,000 nodes where 4,400 draw it closer.
+- The Conversion card says what Auto takes a picture for, next to the Auto switch. If it is wrong, pick the right type there: it holds for that picture, and Auto stays on for the next.
+- A detailed picture with its nodes shown pans and zooms about three times quicker.
+- A small picture grows to fill its card.
+
 ## 1.3.2 (December 22, 2026)
 
 - The Mac app is signed by LUNARWERX LLC and notarized by Apple, so it opens without a detour through System Settings.
