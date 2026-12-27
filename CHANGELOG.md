@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.5 (December 27, 2026)
+
+- **Shaded drawing + Enlarge 2×:** fixed pen-stroke and ink detection at 2× resolution so round-capped outlines stay round (no pointy or diamond ends), dark outlines stay flat ink instead of gradients, and tiny stray specks are cleaned up properly.
+- **Faster Shaded drawings:** parallelized smoothing, distance transforms, and edge passes across CPU cores (~25% faster on 2× shaded drawings, bit-exact results).
+
 ## 1.5.4 (December 27, 2026)
 
 - **Enlarge 2×** now works on **Shaded drawing** pictures as well as blended artwork: runs the smooth 2× neural upscaler first and traces at full resolution while keeping the drawing at its original size, sharpening thin tips, small details, and outlines with zero gradient banding.
