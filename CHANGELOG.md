@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5.3 (December 27, 2026)
+
+- Better built-in cleanup for blurry pictures (1×): ~10% cleaner edges, sharper lettering, and smaller vector files, with no slowdown.
+- Much better **Enlarge 2×**: smooth residual upscaling eliminates sky and gradient banding, sharpens text, and produces 14% smaller files.
+- Fixed a mismatch where the command-line tool and the desktop/browser app fitted gradients slightly differently on restored pictures, plus a bug when passing `--restore-weights` with an enlarging network.
+- Website: added a one-click **Upscale** tool (`/upscale/`) to clean up or enlarge a picture 1×, 2× or 4× and download a PNG right in your browser without running the vector pipeline.
+
 ## 1.5.2 (December 25, 2026)
 
 - "Shaded drawing" keeps thin parts at their full width: the trunk of a small tree is no longer pinched between its branches, and there are no more small nicks where a branch meets it.
