@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.6 (December 27, 2026)
+
+- **Much lower peak memory (desktop & browser):** sized each neural-restore layer's streaming ring buffer to its exact live window and compacted the smooth tracer's adjacency graph, distance buffers, and dead arrays. On a 2816×1536 enlarged illustration, peak RAM drops **76%** on Shaded 2× (`1,315 → 308 MiB`) and **62%** on Blended 2× (`1,315 → 504 MiB`) with byte-identical output and equal or faster speed.
+
 ## 1.5.5 (December 27, 2026)
 
 - **Shaded drawing + Enlarge 2×:** fixed pen-stroke and ink detection at 2× resolution so round-capped outlines stay round (no pointy or diamond ends), dark outlines stay flat ink instead of gradients, and tiny stray specks are cleaned up properly.
