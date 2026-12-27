@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.4 (December 27, 2026)
+
+- **Enlarge 2×** now works on **Shaded drawing** pictures as well as blended artwork: runs the smooth 2× neural upscaler first and traces at full resolution while keeping the drawing at its original size, sharpening thin tips, small details, and outlines with zero gradient banding.
+
 ## 1.5.3 (December 27, 2026)
 
 - Better built-in cleanup for blurry pictures (1×): ~10% cleaner edges, sharper lettering, and smaller vector files, with no slowdown.
