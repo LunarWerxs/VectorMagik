@@ -3,7 +3,7 @@
 ## 1.5.7 (December 30, 2026)
 
 - **Leaner browser & desktop tracing:** removed extra copies in the browser WebAssembly pipeline (drops, frames, and pixel buffers) and optimized SVG/PDF path generation with smooth Bezier (`S`/`T`) shorthands and attribute hoisting for `--smallest` output.
-- **Smaller release binaries & updated checks:** enabled symbol stripping on release builds, synced `lw-perf`, deduplicated `miniz_oxide`, updated `argus-lite` beacon scheduling, and added a fast release-profile Windows installer check.
+- **Smaller release binaries & updated checks:** enabled symbol stripping on release builds, synced `lw-perf`, deduplicated `miniz_oxide`, and added a fast release-profile Windows installer check.
 
 ## 1.5.6 (December 27, 2026)
 
