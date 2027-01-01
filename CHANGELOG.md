@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.8 (January 1, 2027)
+
+- Buying and licence keys work again.
+- An update no longer closes the window over unsaved work or a running conversion: it waits and asks first.
+- Phone photos open the right way up.
+- SVG and PDF files with extremely deep nesting no longer crash the app.
+- Very large PDF pages keep their real size.
+
 ## 1.5.7 (December 30, 2026)
 
 - **Leaner browser & desktop tracing:** removed extra copies in the browser WebAssembly pipeline (drops, frames, and pixel buffers) and optimized SVG/PDF path generation with smooth Bezier (`S`/`T`) shorthands and attribute hoisting for `--smallest` output.
